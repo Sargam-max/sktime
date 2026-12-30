@@ -107,9 +107,8 @@ class TiRexForecaster(BaseForecaster):
     >>> # Minimal usage (doctest is skipped since it requires torch and model files)
     >>> import pandas as pd
     >>> from sktime.forecasting.tirex import TiRexForecaster
-    >>> from sktime.forecasting.base import ForecastingHorizon
     >>> y = pd.Series([1, 2, 3, 4, 5])
-    >>> fh = ForecastingHorizon([1, 2, 3], is_relative=True)
+    >>> fh = 3
     >>> f = TiRexForecaster()  # doctest: +SKIP
     >>> f.fit(y)               # doctest: +SKIP
     >>> y_pred = f.predict(fh) # doctest: +SKIP

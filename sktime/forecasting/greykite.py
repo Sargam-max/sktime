@@ -217,9 +217,8 @@ class GreykiteForecaster(BaseForecaster):
     --------
     >>> from sktime.datasets import load_airline
     >>> from sktime.forecasting.greykite import GreykiteForecaster
-    >>> from sktime.forecasting.base import ForecastingHorizon
     >>> y = load_airline().to_timestamp()
-    >>> fh = ForecastingHorizon([1, 2, 3])
+    >>> fh = 3
     >>> forecaster = GreykiteForecaster()
     >>> forecaster.fit(y=y, fh=fh)  # doctest: +SKIP
     >>> y_pred = forecaster.predict(fh=fh) # doctest: +SKIP

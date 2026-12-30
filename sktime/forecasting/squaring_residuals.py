@@ -75,7 +75,6 @@ class SquaringResiduals(BaseForecaster):
     Examples
     --------
     >>> from sktime.datasets import load_macroeconomic
-    >>> from sktime.forecasting.base import ForecastingHorizon
     >>> from sktime.forecasting.naive import NaiveForecaster
     >>> from sktime.forecasting.theta import ThetaForecaster
     >>> from sktime.forecasting.squaring_residuals import SquaringResiduals
@@ -84,7 +83,7 @@ class SquaringResiduals(BaseForecaster):
     >>> y = load_macroeconomic().realgdp  # doctest: +SKIP
     >>> sqr = SquaringResiduals(forecaster=fc, residual_forecaster=var_fc)
     ... # doctest: +SKIP
-    >>> fh = ForecastingHorizon(values=[1, 2, 3])  # doctest: +SKIP
+    >>> fh = 3  # doctest: +SKIP
     >>> sqr = sqr.fit(y, fh=fh)  # doctest: +SKIP
     >>> pred_interval = sqr.predict_interval(coverage=0.95)  # doctest: +SKIP
     """
